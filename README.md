@@ -1,4 +1,4 @@
-# 📊 AI-Powered Conversational Excel Analytics Chatbot
+# 📊 Conversational BI Chatbot with AI & Google Sheets
 
 An interactive **AI-driven data analytics chatbot** built using **n8n**, **OpenAI**, and **Google Sheets**, designed to explore and visualize the famous **Titanic dataset** through natural language queries.
 
